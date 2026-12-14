@@ -15,6 +15,7 @@
 - [Cơm trưa văn phòng](https://bepnuc.io.vn/com-van-phong/): đặt cơm nhóm, giao tận nơi, freeship
 - [Menu](https://bepnuc.io.vn/menu/): các món quán thường nấu, có giá
 - [Ảnh món](https://bepnuc.io.vn/anh-mon/): ảnh thật các món, chụp tại quán
+- [Khách nói gì](https://bepnuc.io.vn/danh-gia/): review thật của khách trên Google Maps (5,0★, 35 đánh giá tính đến 15/12/2026)
 - [English](https://bepnuc.io.vn/en/menu/): menu in English
 - [Hỏi đáp](https://bepnuc.io.vn/hoi-dap/): giờ mở, giá, giao hàng
 - [Giới thiệu](https://bepnuc.io.vn/gioi-thieu/): về quán
