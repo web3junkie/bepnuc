@@ -1,6 +1,6 @@
 # Quán Bếp Núc
 
-> Quán cơm kiểu nhà ở 53A Phan Đăng Lưu, phường Cầu Kiệu, Phú Nhuận, TP.HCM, chuyên cơm trưa văn phòng. Slogan: Mở nắp là vị nhà.
+> Quán cơm kiểu nhà ở 53A Phan Đăng Lưu, phường Cầu Kiệu (quận Phú Nhuận cũ), TP. Hồ Chí Minh (Sài Gòn; Ho Chi Minh City, Vietnam), chuyên cơm trưa văn phòng. Slogan: Mở nắp là vị nhà.
 
 - Giờ mở: Thứ 2 – Thứ 7, 6h30 – 17h30; cơm trưa 10h30 – 15h30; nghỉ Chủ nhật.
 - Một phần cơm: cơm, món mặn, rau xào, canh, tráng miệng; từ 35K.
@@ -13,7 +13,9 @@
 
 - [Menu hôm nay](https://bepnuc.io.vn/menu-hom-nay/): món của ngày, cập nhật mỗi ngày
 - [Cơm trưa văn phòng](https://bepnuc.io.vn/com-van-phong/): đặt cơm nhóm, giao tận nơi, freeship
-- [Menu](https://bepnuc.io.vn/menu/): các món quán thường nấu
+- [Menu](https://bepnuc.io.vn/menu/): các món quán thường nấu, có giá
+- [Ảnh món](https://bepnuc.io.vn/anh-mon/): ảnh thật các món, chụp tại quán
+- [English](https://bepnuc.io.vn/en/menu/): menu in English
 - [Hỏi đáp](https://bepnuc.io.vn/hoi-dap/): giờ mở, giá, giao hàng
 - [Giới thiệu](https://bepnuc.io.vn/gioi-thieu/): về quán
 - [Google Maps](https://www.google.com/maps?cid=1633953993107618003): chỉ đường, menu hôm nay, review
